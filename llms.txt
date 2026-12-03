@@ -2,6 +2,8 @@
 
 > Local usage and spending diagnostics for Claude Code and Codex, with a Claude Code plugin.
 
+Needs: Node.js 22+ (Node 24 from source) and local Claude Code or Codex transcripts. No network, no money, no account, no Nostr, no Lightning.
+
 ## Documentation
 
 - [Setup and reports](https://github.com/forgesworn/quench/blob/main/README.md): Install from source and inspect the local usage reports.

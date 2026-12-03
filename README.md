@@ -2,6 +2,8 @@
 
 See where your Claude Code and Codex spend goes, and what you could change.
 
+**Needs:** Node.js 22+ (Node 24 from source) and local Claude Code or Codex transcripts. No network, no money, no account, no Nostr, no Lightning.
+
 Quench reads the transcripts Claude Code and Codex keep on your machine,
 prices every request, and ranks the changes that could lower the cost. Each
 figure says how far it is known to hold. Quench can make a suggested
